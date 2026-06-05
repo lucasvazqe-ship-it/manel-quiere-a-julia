@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manel quiere a Julia Torrado</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    color:white;
+    text-align:center;
+}
+header{padding:50px 20px;}
+h1{font-size:3em;}
+.corazon{font-size:5em;animation:latido 1s infinite;}
+@keyframes latido{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+}
+.contenido{
+    max-width:800px;
+    margin:auto;
+    padding:20px;
+    font-size:1.2em;
+}
+button{
+    background:white;
+    color:#ff5e7e;
+    border:none;
+    padding:15px 25px;
+    border-radius:30px;
+    cursor:pointer;
+}
+footer{
+    margin-top:40px;
+    padding:20px;
+    background:rgba(255,255,255,.15);
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Manel quiere a Julia Torrado</h1>
+<div class="corazon">❤️</div>
+</header>
+
+<div class="contenido">
+<p>Esta página está dedicada a Manel y Julia Torrado.</p>
+<p>Que cada día esté lleno de sonrisas, buenos momentos y recuerdos inolvidables.</p>
+
+<button onclick="mensaje()">Mensaje especial</button>
+<p id="texto"></p>
+</div>
+
+<footer>❤️ Manel quiere a Julia Torrado ❤️</footer>
+
+<script>
+function mensaje(){
+ document.getElementById('texto').innerHTML =
+ 'Julia Torrado, eres una persona muy especial para Manel. ❤️';
+}
+</script>
+</body>
+</html>
